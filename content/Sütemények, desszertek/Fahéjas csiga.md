@@ -1,5 +1,5 @@
 ---
-date: 2026-04-04T19:58:15+02:00
+date: 2026-11-19T19:20:38+01:00
 "Forrás:": https://www.instagram.com/p/DOleIaOCF6S/
 "Elkészítési idő:": 2 óra
 ---
@@ -7,36 +7,36 @@ date: 2026-04-04T19:58:15+02:00
 
 # Hozzávalók
 
-<span data-qty-parse>20 csiga</span>
+<span data-qty-parse>10 csiga</span>
 
 ## Tészta
 
-- 60 dkg liszt
-- 10 dkg cukor
-- 10 dkg vaj
-- 2 db tojás
-- 2,5 dl tej
-- 25 g élesztő
-- 1 csomag vaníliás cukor
+- 300 g liszt
+- 50 g cukor
+- 50 g vaj
+- 1 db tojás
+- 1,25 dl tej
+- 12,5 g élesztő
+- 0,5 csomag vaníliás cukor
 - kelesztési idő: 45-50 perc
 
 ## Töltelék
 
-- 15 dkg puha vaj
-- 30 dkg cukor
-- 6 tk őrölt fahéj
+- 110 g puha vaj
+- 225 g cukor
+- 5 tk őrölt fahéj
 
 ## Krém a tetejére
 
-- 250 g Mascarpone
-- 100 g sűrített tej
+- 125 g Mascarpone
+- 50 g sűrített tej
 
 ## Krém alternatíva:
 
-- 200 g habtejszín
-- 50 g krémsajt
-- 100 g sűrített tej
-- 1 csapott teáskanálnyi por zselatin
+- 100 g habtejszín
+- 25 g krémsajt
+- 50 g sűrített tej
+- 0,5 csapott teáskanálnyi por zselatin
 
 # Elkészítés
 

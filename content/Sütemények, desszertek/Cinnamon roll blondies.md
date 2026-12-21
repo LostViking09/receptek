@@ -1,5 +1,5 @@
 ---
-date: 2026-10-16T13:37:44+02:00
+date: 2026-10-16T13:38:29+02:00
 "Forrás:": https://bromabakery.com/cinnamon-roll-blondies/
 "Elkészítési idő:": 45 perc
 ---
