@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21T10:37:20+01:00
+date: 2026-12-21T11:28:21+01:00
 "Forrás:": Saját recept
 "Elkészítési idő:": 
 ---
@@ -11,22 +11,22 @@ date: 2026-12-21T10:37:20+01:00
 
 ## Tészta
 
-- 40 dkg liszt
-- 12,5 dkg porcukor
+- 400 g liszt
+- 125 g porcukor
 - 187,5 g margarin
 - 1,5 db tojássárgája
 - 0,5 db citrom héja és leve
 - kevés rum
 - 0,5 csomag sütőpor és egy kevés szódabikarbóna
-- 1,5 dkg élesztő
+- 15 g élesztő
 - tejföl (kis kanál)
 
 ## Töltelék (Diós - 1 rúdhoz)
 
-- 20 dkg dió
-- 7,5 dkg porcukor
+- 200 g dió
+- 75 g porcukor
 - 0,5 evőkanál kakaópor
-- 3 dkg margarin
+- 30 g margarin
 - 0,5 csomag vaníliás cukor
 - kevés rumaroma
 - 0,5 dl tej
@@ -36,8 +36,8 @@ date: 2026-12-21T10:37:20+01:00
 - 1,5 dl tej
 - 1,5 csomag forró csoki italpor (kb. 50 g)
 - 0,5 csomag mézeskalács fűszerkeverék
-- 3 dkg mézeskalács (reszelve)
-- 7,5 dkg pillecukor (kis méretű)
+- 30 g mézeskalács (reszelve)
+- 75 g pillecukor (kis méretű)
 
 # Elkészítés
 
